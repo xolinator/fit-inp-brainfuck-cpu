@@ -1,0 +1,17 @@
+# build artifacts
+*.o
+*.obj
+*.exe
+*.out
+a.out
+*.class
+*.bin
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# misc
+*.log
+.DS_Store
+Thumbs.db
+*.pro.user*
